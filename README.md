@@ -73,5 +73,18 @@ Macro F1-score is also used as the primary scoring metric during hyperparameter 
 
 The project uses the Dry Bean dataset : https://www.kaggle.com/datasets/sansuthi/dry-bean-dataset
 
+Academic Context
+
+This project was developed collaboratively as a team assignment for the Discrete Mathematics course in the Informatics Engineering program at Universitas Negeri Semarang (UNNES).
+
+The project involved teamwork in data analysis, machine learning implementation, model evaluation, and the development of an interactive Streamlit application.
+
+Project Team
+
+This project was completed collaboratively by:
+Rasya Alvansyah Putera
+Nadia Azizah
+Andi Aria
+Muhammad Rizki Amalan
 
 
